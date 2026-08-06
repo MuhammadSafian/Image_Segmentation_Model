@@ -1,6 +1,10 @@
 # Image Segmentation with U-Net (Person Segmentation)
 
-This repository contains a deep learning project focused on semantic image segmentation. The model is designed to detect and segment people from backgrounds in images using a custom-built **U-Net** architecture implemented in **TensorFlow/Keras**.
+> A deep learning computer vision project focused on semantic image segmentation to detect and segment people from backgrounds using a custom U-Net architecture.
+
+**[Watch the Project Demo on LinkedIn](https://www.linkedin.com/posts/muhammad-safian-46a82b360_computervision-deeplearning-unet-activity-7374407709951094784-83wz?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFnSztIBAhMN76QyZl_7UWDbTtVFcdsVvTY)**
+
+---
 
 ## Project Overview
 
@@ -64,4 +68,4 @@ You can easily use the provided `.keras` model to segment people in your own ima
    ```
 
 ## Author
-[Muhammad Safian]
+Muhammad Safian
